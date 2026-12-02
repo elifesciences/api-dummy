@@ -22,7 +22,7 @@
         "silexandfriends/silex": "^2.3",
         "symfony/finder": "^4.4",
         "symfony/http-foundation": "^4.4",
-        "symfony/http-kernel": "^4.4"
+        "symfony/http-kernel": "^5.0"
     },
     "require-dev": {
         "elife/api": "^2.31",
